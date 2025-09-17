@@ -1,0 +1,57 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.9.34902.65
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "2.Services", "2.Services", "{DE22083D-4035-4F61-A209-A74082C29D9F}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "3.Infraesrtructure", "3.Infraesrtructure", "{F917E737-24A4-45D9-AEAE-0B5A75F0AC1C}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "1.Webapi", "1.Webapi", "{5B43AB54-920C-4AB3-8CD9-8C77EC5E6421}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "4.Commons", "4.Commons", "{BBAEBD99-97F2-4BCC-B492-C17871213B1B}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "BankAccounts.Api", "src\BankAccounts.Api\BankAccounts.Api.csproj", "{7C74A227-8409-48B7-B385-8D659A6F3F34}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "BankAccounts.Services", "src\BankAccounts.Services\BankAccounts.Services.csproj", "{DCE9B5AD-A2F5-408F-88DC-C0CEAE34C700}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "BankAccounts.Infraestructure", "src\BankAccounts.Infraestructure\BankAccounts.Infraestructure.csproj", "{5C049940-8BD3-4C20-BD3F-3CCF46530135}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "BankAccounts.Commons", "src\BankAccounts.Commons\BankAccounts.Commons.csproj", "{519FEDAD-AAD6-46FB-ADBF-9A20F612E9EE}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{7C74A227-8409-48B7-B385-8D659A6F3F34}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{7C74A227-8409-48B7-B385-8D659A6F3F34}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{7C74A227-8409-48B7-B385-8D659A6F3F34}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{7C74A227-8409-48B7-B385-8D659A6F3F34}.Release|Any CPU.Build.0 = Release|Any CPU
+		{DCE9B5AD-A2F5-408F-88DC-C0CEAE34C700}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{DCE9B5AD-A2F5-408F-88DC-C0CEAE34C700}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{DCE9B5AD-A2F5-408F-88DC-C0CEAE34C700}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{DCE9B5AD-A2F5-408F-88DC-C0CEAE34C700}.Release|Any CPU.Build.0 = Release|Any CPU
+		{5C049940-8BD3-4C20-BD3F-3CCF46530135}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{5C049940-8BD3-4C20-BD3F-3CCF46530135}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{5C049940-8BD3-4C20-BD3F-3CCF46530135}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{5C049940-8BD3-4C20-BD3F-3CCF46530135}.Release|Any CPU.Build.0 = Release|Any CPU
+		{519FEDAD-AAD6-46FB-ADBF-9A20F612E9EE}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{519FEDAD-AAD6-46FB-ADBF-9A20F612E9EE}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{519FEDAD-AAD6-46FB-ADBF-9A20F612E9EE}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{519FEDAD-AAD6-46FB-ADBF-9A20F612E9EE}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{7C74A227-8409-48B7-B385-8D659A6F3F34} = {5B43AB54-920C-4AB3-8CD9-8C77EC5E6421}
+		{DCE9B5AD-A2F5-408F-88DC-C0CEAE34C700} = {DE22083D-4035-4F61-A209-A74082C29D9F}
+		{5C049940-8BD3-4C20-BD3F-3CCF46530135} = {F917E737-24A4-45D9-AEAE-0B5A75F0AC1C}
+		{519FEDAD-AAD6-46FB-ADBF-9A20F612E9EE} = {BBAEBD99-97F2-4BCC-B492-C17871213B1B}
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {61B5A0D4-49C1-4CFB-BE0E-6EEFA0F924F3}
+	EndGlobalSection
+EndGlobal

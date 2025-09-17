@@ -1,0 +1,1 @@
+{"Id":1,"AccountNumber":"123","OwnerName":"Juan P\u00E9rez","Balance":0,"CreatedAt":"2025-09-16T15:30:00Z"}
